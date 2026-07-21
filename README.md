@@ -2,9 +2,8 @@
 
 Computer Science graduate from York University with a passion for building things people actually enjoy using; whether it's a full-stack web app or a game I shipped solo. I love the whole process: from rough ideas and wireframes to something real people can use.
 
-🔭 Always cooking up something new
-🌱 Always sharpening my full-stack fundamentals
 🎮 Web dev & Game dev
+
 📫 Say hi: adammokdad2003@gmail.com
 
 ---
