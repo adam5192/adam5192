@@ -1,6 +1,6 @@
 # Hi, I'm Adam 👋 // Developer
 
-Computer Science graduate from York University with a passion for building things people actually enjoy using; whether it's a full-stack web app or a game I shipped solo. I love the whole process: from rough ideas and wireframes to something real people can use.
+Computer Science graduate and full-stack web-developer from Toronto.
 
 🎮 Web dev & Game dev
 
@@ -29,15 +29,15 @@ Computer Science graduate from York University with a passion for building thing
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Have a look at some of my work!
 
-**🎮 [Deepseeker](https://nessyu.itch.io/deepseeker)** — A 2D survival crafting game created in Unity with a group of 5 members
+**🎮 [Deepseeker](https://nessyu.itch.io/deepseeker)** : A 2D survival crafting game created in Unity with a group of 5 members.
 
-**📝 [Notely](https://notes.adammokdad.com/)** — Full-stack notes with real-time sync and authentication
+**📝 [Notely](https://notes.adammokdad.com/)** : Full-stack notes with real-time sync and authentication.
 
-**🎮 [Spellstorm Academy](https://adam5192.itch.io/spellstorm-academy)** — A solo-developed Unity bullet-heaven style game. Built from concept to final build
+**🎮 [Spellstorm Academy](https://adam5192.itch.io/spellstorm-academy)** : A solo-developed Unity bullet-heaven style game. 
 
-**🌍 [TripDrop](https://tripdrop.adammokdad.com/)** — Full-stack trip planner & tracker
+**🌍 [TripDrop](https://tripdrop.adammokdad.com/)** : Full-stack trip planner & tracker
 Plan trips, log and rate activities, search real places, and see them as pins on an interactive map. Vanilla JS, Supabase auth + database, Leaflet maps.
 
 
