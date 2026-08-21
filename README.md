@@ -31,6 +31,8 @@ Computer Science graduate and full-stack web-developer from Toronto.
 
 ### 🚀 Have a look at some of my work!
 
+**📝 [Playloggd](https://playloggd.adammokdad.com/)** : Track your backlog, import your entire Steam library in one go, and get an AI recommendation for what to play next, with reasoning tied to what you've actually rated.
+
 **🎮 [Deepseeker](https://nessyu.itch.io/deepseeker)** : A 2D survival crafting game created in Unity with a group of 5 members.
 
 **📝 [Notely](https://notes.adammokdad.com/)** : Full-stack notes with real-time sync and authentication.
